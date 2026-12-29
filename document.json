@@ -1,0 +1,533 @@
+{
+  "title": "京都大學附屬圖書館藏《寺請状之事（舛屋吉太郎）》包紙與養春院證書（嘉永四年，RB00029178） / A Kyoto temple certificate for Masuya Kichitarō and its wrapper, 1851 (Kyoto University Main Library, RB00029178)",
+  "version": "0.2.0",
+  "catalogue": "https://rmda.kulib.kyoto-u.ac.jp/item/rb00029178",
+  "manifest": "https://rmda.kulib.kyoto-u.ac.jp/iiif/metadata_manifest/RB00029178/manifest.json",
+  "creator": "Chu, Chen-Yu",
+  "review": "AI-assisted image collation, no full human collation",
+  "pages": [
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029178/canvas/p1",
+      "label": "p001 包紙 · Wrapper",
+      "image_sha256": "32233d7916288175df22af427db4958aa9fd4d9998fad33a39af076a27c62649",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029178%2FRB00029178_00001_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        1570,
+        2000
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p001-c01",
+          "location": "左折上段",
+          "layer": "正文",
+          "text": "寺請状",
+          "annotated": "〖寺請状〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 3,
+              "candidates": [
+                "寺請状"
+              ],
+              "reason": "首字濃墨，次字左見言旁短筆，末有交叉筆。參校館錄及本紙首題，另一讀作清水。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "首字濃墨，次字左見言旁短筆，末有交叉筆。參校館錄及本紙首題，另一讀作清水。"
+        },
+        {
+          "id": "p001-c02",
+          "location": "左折下段右行",
+          "layer": "正文",
+          "text": "藤屋平兵衛借家",
+          "annotated": "〖藤屋平兵衛借家〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 7,
+              "candidates": [
+                "藤屋平兵衛借家"
+              ],
+              "reason": "下段較高起，平字附近橫筆可辨，據館註列整段候選，與左行交疊處字界未定。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "下段較高起，平字附近橫筆可辨，據館註列整段候選，與左行交疊處字界未定。"
+        },
+        {
+          "id": "p001-c03",
+          "location": "左折下段左行",
+          "layer": "正文",
+          "text": "升屋吉太郎",
+          "annotated": "〖升屋吉太郎〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 5,
+              "candidates": [
+                "升屋吉太郎"
+              ],
+              "reason": "濃墨首字斜橫交叉，末字垂筆，下方墨痕另存疑。依館方包紙釋文暫列。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "濃墨首字斜橫交叉，末字垂筆，下方墨痕另存疑。依館方包紙釋文暫列。"
+        },
+        {
+          "id": "p001-c04",
+          "location": "次左折下方",
+          "layer": "館籤",
+          "text": "京都町方文書　GB 374　キ 1　F-103　京大附図",
+          "annotated": "京都町方文書　GB 374　キ 1　F-103　京大附図",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "原尺寸核對紅框，第四格手寫及框下黑字均可見。"
+        }
+      ],
+      "layout": "包紙右二折無文字，右方見墨點。左折上段大字題名，下段並行細字，相鄰折面下端附紅框籤。核過原尺寸兩行交錯處及籤旁紙裂。"
+    },
+    {
+      "id": "https://rmda.kulib.kyoto-u.ac.jp/iiif/RB00029178/canvas/p2",
+      "label": "p002 寺請狀 · Certificate",
+      "image_sha256": "509be272ac655d260883243d74bd7db6283e920dc1f643b78a9a7b5780fb1ac1",
+      "source_image": "https://rmda.kulib.kyoto-u.ac.jp/iiif/3/RB00029178%2FRB00029178_00002_0.ptif/full/!2000,2000/0/default.jpg",
+      "size": [
+        2000,
+        1685
+      ],
+      "state": "reviewed",
+      "columns": [
+        {
+          "id": "p002-c01",
+          "location": "右一",
+          "layer": "正文",
+          "text": "寺請状之事",
+          "annotated": "寺請状之事",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "標題低於一字，末字中豎下垂。"
+        },
+        {
+          "id": "p002-c02",
+          "location": "右二",
+          "layer": "正文",
+          "text": "一　下立賣大宮東江入北側　藤屋平兵衛殿",
+          "annotated": "一　下立賣〖大宮〗〖東江〗入〖北〗側　〖藤〗屋〖平兵衛殿〗",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 5,
+              "length": 2,
+              "candidates": [
+                "大宮"
+              ],
+              "reason": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+            },
+            {
+              "offset": 7,
+              "length": 2,
+              "candidates": [
+                "東江"
+              ],
+              "reason": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "北"
+              ],
+              "reason": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "藤"
+              ],
+              "reason": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+            },
+            {
+              "offset": 15,
+              "length": 4,
+              "candidates": [
+                "平兵衛殿"
+              ],
+              "reason": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "宮下連筆有西讀，參照館錄暫作東江，側字右豎長引。屋下似平字，與包紙對讀仍留疑。"
+        },
+        {
+          "id": "p002-c03",
+          "location": "右三",
+          "layer": "正文",
+          "text": "家借宅仕居□舛屋吉太郎と申仁",
+          "annotated": "〖家借宅〗〖仕居〗□〖舛〗屋吉〖太郎〗と申仁",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 3,
+              "candidates": [
+                "家借宅"
+              ],
+              "reason": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+            },
+            {
+              "offset": 3,
+              "length": 2,
+              "candidates": [
+                "仕居"
+              ],
+              "reason": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [],
+              "reason": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+            },
+            {
+              "offset": 6,
+              "length": 1,
+              "candidates": [
+                "舛"
+              ],
+              "reason": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+            },
+            {
+              "offset": 9,
+              "length": 2,
+              "candidates": [
+                "太郎"
+              ],
+              "reason": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "首字承上欄，居後短筆未定。中段原疑妹，合看包紙及館題暫擬舛。吉下細筆連續。"
+        },
+        {
+          "id": "p002-c04",
+          "location": "右四",
+          "layer": "正文",
+          "text": "宗旨ハ代々浄土宗ニ而當院旦那ニ紛無",
+          "annotated": "宗旨〖ハ〗代々浄土宗〖ニ而〗當院旦〖那〗〖ニ〗紛無",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "ハ"
+              ],
+              "reason": "旨下短筆未漏，院下字密，旦那第二字存疑。"
+            },
+            {
+              "offset": 8,
+              "length": 2,
+              "candidates": [
+                "ニ而"
+              ],
+              "reason": "旨下短筆未漏，院下字密，旦那第二字存疑。"
+            },
+            {
+              "offset": 13,
+              "length": 1,
+              "candidates": [
+                "那"
+              ],
+              "reason": "旨下短筆未漏，院下字密，旦那第二字存疑。"
+            },
+            {
+              "offset": 14,
+              "length": 1,
+              "candidates": [
+                "ニ"
+              ],
+              "reason": "旨下短筆未漏，院下字密，旦那第二字存疑。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "旨下短筆未漏，院下字密，旦那第二字存疑。"
+        },
+        {
+          "id": "p002-c05",
+          "location": "右五",
+          "layer": "正文",
+          "text": "御座候若御法度邪宗門抔と申訴",
+          "annotated": "御座候若御法度〖邪〗宗〖門〗抔と申訴",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 7,
+              "length": 1,
+              "candidates": [
+                "邪"
+              ],
+              "reason": "御座候三字緊連，宗下回環成門形。訴下接次欄人字。"
+            },
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "門"
+              ],
+              "reason": "御座候三字緊連，宗下回環成門形。訴下接次欄人字。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "御座候三字緊連，宗下回環成門形。訴下接次欄人字。"
+        },
+        {
+          "id": "p002-c06",
+          "location": "右六",
+          "layer": "正文",
+          "text": "人於有之ハ拙僧何方迄も罷出其埒明",
+          "annotated": "人於有之ハ拙僧何方〖迄〗〖も〗罷出其埒明",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 9,
+              "length": 1,
+              "candidates": [
+                "迄"
+              ],
+              "reason": "人下可見於字，初讀未列。方下連筆，末字臨紙底。"
+            },
+            {
+              "offset": 10,
+              "length": 1,
+              "candidates": [
+                "も"
+              ],
+              "reason": "人下可見於字，初讀未列。方下連筆，末字臨紙底。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "人下可見於字，初讀未列。方下連筆，末字臨紙底。"
+        },
+        {
+          "id": "p002-c07",
+          "location": "右七",
+          "layer": "正文",
+          "text": "町中江少も御難儀相掛申間敷候為",
+          "annotated": "町中〖江〗〖少〗〖も〗〖御〗難儀相掛申間敷候為",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 2,
+              "length": 1,
+              "candidates": [
+                "江"
+              ],
+              "reason": "中下細筆，難儀較清晰，為字落在本欄最下。"
+            },
+            {
+              "offset": 3,
+              "length": 1,
+              "candidates": [
+                "少"
+              ],
+              "reason": "中下細筆，難儀較清晰，為字落在本欄最下。"
+            },
+            {
+              "offset": 4,
+              "length": 1,
+              "candidates": [
+                "も"
+              ],
+              "reason": "中下細筆，難儀較清晰，為字落在本欄最下。"
+            },
+            {
+              "offset": 5,
+              "length": 1,
+              "candidates": [
+                "御"
+              ],
+              "reason": "中下細筆，難儀較清晰，為字落在本欄最下。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "中下細筆，難儀較清晰，為字落在本欄最下。"
+        },
+        {
+          "id": "p002-c08",
+          "location": "右八",
+          "layer": "正文",
+          "text": "後日寺請状一札仍如件",
+          "annotated": "後日寺請状一札仍如件",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "首字為後，接前欄為。件字豎畫下垂。"
+        },
+        {
+          "id": "p002-c09",
+          "location": "年記右",
+          "layer": "正文",
+          "text": "嘉永四亥年",
+          "annotated": "嘉永四亥年",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "四下接亥，無可另立為辛的筆畫。"
+        },
+        {
+          "id": "p002-c10",
+          "location": "年記左",
+          "layer": "正文",
+          "text": "九月",
+          "annotated": "九月",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "九字較左低起。"
+        },
+        {
+          "id": "p002-c11",
+          "location": "署名右側",
+          "layer": "正文",
+          "text": "浄土宗本山知恩寺中",
+          "annotated": "浄土宗本山知恩寺中",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "小字在年號右下，中字拖長。"
+        },
+        {
+          "id": "p002-c12",
+          "location": "年記下方",
+          "layer": "正文",
+          "text": "養春院",
+          "annotated": "養〖春〗院",
+          "in_reading": true,
+          "uncertainties": [
+            {
+              "offset": 1,
+              "length": 1,
+              "candidates": [
+                "春"
+              ],
+              "reason": "放大後中字草書細小，曾擬源，參照館註暫列春。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "放大後中字草書細小，曾擬源，參照館註暫列春。"
+        },
+        {
+          "id": "p002-c13",
+          "location": "署名下緣",
+          "layer": "印記",
+          "text": "〔圓形墨印〕",
+          "annotated": "〔圓形墨印〕",
+          "in_reading": false,
+          "uncertainties": [],
+          "gaps": [
+            {
+              "offset": 0,
+              "extent": "unknown",
+              "reason": "重圈圓印與院字相疊，印文及字數未定。"
+            }
+          ],
+          "marks": [],
+          "editorial_note": "重圈圓印與院字相疊，印文及字數未定。"
+        },
+        {
+          "id": "p002-c14",
+          "location": "左下右行",
+          "layer": "正文",
+          "text": "年寄",
+          "annotated": "年寄",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "寄下緊收，墨重。"
+        },
+        {
+          "id": "p002-c15",
+          "location": "左下左行",
+          "layer": "正文",
+          "text": "町中",
+          "annotated": "町中",
+          "in_reading": true,
+          "uncertainties": [],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "町與中之間略空，兩字各有長豎。"
+        },
+        {
+          "id": "p002-c16",
+          "location": "右下背透",
+          "layer": "館籤",
+          "text": "京都町方文書　GB 374　キ 1　京大附図",
+          "annotated": "〖京都町方文書〗　〖GB 374〗　〖キ 1〗　〖京大附図〗",
+          "in_reading": false,
+          "uncertainties": [
+            {
+              "offset": 0,
+              "length": 6,
+              "candidates": [
+                "京都町方文書"
+              ],
+              "reason": "反向透影，第四格未能確讀，不補包紙號。"
+            },
+            {
+              "offset": 7,
+              "length": 6,
+              "candidates": [
+                "GB 374"
+              ],
+              "reason": "反向透影，第四格未能確讀，不補包紙號。"
+            },
+            {
+              "offset": 14,
+              "length": 3,
+              "candidates": [
+                "キ 1"
+              ],
+              "reason": "反向透影，第四格未能確讀，不補包紙號。"
+            },
+            {
+              "offset": 18,
+              "length": 4,
+              "candidates": [
+                "京大附図"
+              ],
+              "reason": "反向透影，第四格未能確讀，不補包紙號。"
+            }
+          ],
+          "gaps": [],
+          "marks": [],
+          "editorial_note": "反向透影，第四格未能確讀，不補包紙號。"
+        }
+      ],
+      "layout": "從低題開始，分七行正文、兩行年月、寺院肩書與署名、壓印及兩行受文者。重核住所末行與借宅者人名、於與為的欄位、年記及印上寺名。右下背透紅格另列，左隅紙面無墨書。"
+    }
+  ]
+}

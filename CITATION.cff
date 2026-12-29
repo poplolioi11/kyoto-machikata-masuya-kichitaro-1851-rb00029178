@@ -1,0 +1,39 @@
+{
+  "cff-version": "1.2.0",
+  "type": "dataset",
+  "title": "京都大學附屬圖書館藏《寺請状之事（舛屋吉太郎）》包紙與養春院證書（嘉永四年，RB00029178） / A Kyoto temple certificate for Masuya Kichitarō and its wrapper, 1851 (Kyoto University Main Library, RB00029178)",
+  "version": "0.2.0",
+  "authors": [
+    {
+      "family-names": "Chu",
+      "given-names": "Chen-Yu",
+      "orcid": "https://orcid.org/0009-0003-9738-6914"
+    }
+  ],
+  "message": "請引用版本、影幅和欄號。 Cite version, canvas and column ID.",
+  "keywords": [
+    "養春院",
+    "寺請狀",
+    "Masuya Kichitarō",
+    "Temple certificates",
+    "京都町方文書",
+    "京都大學附屬圖書館",
+    "江戶時代",
+    "戶籍史",
+    "寺請制度",
+    "日本社會史",
+    "日文手稿",
+    "數位人文",
+    "Kyoto town documents",
+    "Temple registration",
+    "Tokugawa Japan",
+    "Japanese manuscripts",
+    "Historical demography",
+    "Kyoto University Main Library",
+    "Digital humanities",
+    "TEI P5"
+  ],
+  "license": "CC-BY-4.0",
+  "abstract": "A wrapper places the names of a Kyoto landlord and tenant beside a fold. The certificate inside gives the address and landlord first, then identifies the tenant on the next line. This edition of the ninth-month certificate of 1851 follows both surfaces. It records uncertainty about the spelling of the tenant’s name, the continuation of a clause across columns and the location of the circular seal under the temple signature.",
+  "url": "https://github.com/poplolioi11/kyoto-machikata-masuya-kichitaro-1851-rb00029178"
+}
